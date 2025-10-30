@@ -1,0 +1,15 @@
+streamlit>=1.37.0
+neo4j>=5.20.0
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+PyMuPDF>=1.24.7
+beautifulsoup4>=4.12.3
+requests>=2.32.3
+pandas>=2.2.2
+networkx>=3.3
+openai>=1.40.0
+tiktoken>=0.7.0
+tenacity>=8.5.0
+spacy>=3.7.5
+pyvis>=0.3.2
+faiss-cpu>=1.8.0.post1 ; platform_system != "Windows"
