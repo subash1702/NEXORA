@@ -1,4 +1,5 @@
 
+
 import os, io, json, tempfile, base64, re
 import streamlit as st
 from dotenv import load_dotenv
@@ -102,7 +103,7 @@ st.markdown('</div>', unsafe_allow_html=True)
 with st.sidebar:
     st.header("⚙️ Settings")
     st.write("Configure `.env` with your keys.")
-    st.code("OPENAI_API_KEY=sk-...\nNEO4J_URI=bolt://localhost:7687\nNEO4J_USER=neo4j\nNEO4J_PASSWORD=changeme")
+    st.code(#######)
 
 tabs = st.tabs(["🏠 Home", "🧩 Preview Graph", "🗃 Write to Neo4j", "📈 Graph Insights (GDS)", "❓ Ask the Graph"])
 
